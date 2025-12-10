@@ -7,6 +7,10 @@ package core.basesyntax;
 public class Factorial {
 
     public int getFactorial(int number) {
+        if (number < 0 || 12 < number) {
+            throw new IllegalArgumentException("This method cannot return results greater than 2 billion; allowed exponential range: [0; 12], got: " + number);
+        }
+
         if (number == 0 || number == 1) {
             return 1;
         }
